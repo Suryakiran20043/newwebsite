@@ -1,1 +1,1 @@
-Hii Everyone thankyou for visiting the profile
+Hii Everyone thankyou for visiting
